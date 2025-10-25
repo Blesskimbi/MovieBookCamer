@@ -1,0 +1,117 @@
+.book-card {
+  background: rgba(26, 26, 46, 0.6);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.book-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 30px rgba(118, 75, 162, 0.3);
+  border-color: rgba(118, 75, 162, 0.3);
+}
+
+.book-card .card-image {
+  position: relative;
+  width: 100%;
+  padding-top: 150%; /* Similar aspect ratio to movie posters */
+  overflow: hidden;
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.book-card .card-image img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.book-card .favorite-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(10px);
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 10;
+}
+
+.book-card .favorite-btn:hover {
+  transform: scale(1.2);
+  background: rgba(0, 0, 0, 0.9);
+}
+
+.book-card .favorite-btn.active {
+  animation: heartbeat 0.3s ease;
+}
+
+.book-card .card-content {
+  padding: 1rem;
+}
+
+.book-card .card-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+  color: #fff;
+  line-height: 1.3;
+  height: 2.6rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: normal;
+}
+.card-author {
+  font-size: 0.9rem;
+  color: #9b59b6;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+
+.book-card .card-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.book-card .card-year {
+  color: #b0b0c0;
+}
+
+.book-card .card-rating {
+  color: #ffd700;
+  font-weight: 600;
+}
+
+.book-card .card-overview {
+  font-size: 0.85rem;
+  color: #b0b0c0;
+  line-height: 1.4;
+  margin-top: 0.5rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .book-card .card-title {
+    font-size: 1rem;
+  }
+  
+  .card-author {
+    font-size: 0.85rem;
+  }
+  
+  .book-card .card-overview {
+    font-size: 0.8rem;
+  }
+}
